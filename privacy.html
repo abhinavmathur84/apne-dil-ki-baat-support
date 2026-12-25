@@ -33,7 +33,7 @@
 
 <div class="container">
   <a class="back-link" href="index.html">← Back to Support</a>
-  <p class="updated">Last updated: May 2026</p>
+  <p class="updated">Last updated: 25 December 2026</p>
 
   <div class="card">
     <h2>Our Commitment to Your Privacy</h2>
@@ -47,10 +47,12 @@
     <p>When you first open the app, Firebase Authentication generates an anonymous user ID. This ID is a random string — it is not linked to your name, email, phone number, or any other personally identifiable information. You receive a randomly generated alias (e.g. "SilentRiver42") that is used for all your posts and replies.</p>
 
     <h3>Content You Post</h3>
-    <p>Posts, replies, and communities you create are stored in our Firebase Firestore database. This content is associated only with your anonymous ID and alias — never your real identity.</p>
+    <p>Posts, replies, votes, reports, group names and communities you create are stored in our Firebase Firestore database. This content is associated only with your anonymous ID and alias — never your real identity. If you attach a photo to a post (where the app offers it), the photo is uploaded to and served from Cloudinary, our image hosting provider. Please do not post photos that identify you.</p>
+<h3>Advertising Data (Google AdMob)</h3>
+<p>The app shows ads served by Google AdMob. AdMob may collect your device's advertising identifier (only if you allow tracking in the iOS prompt), ad interactions, approximate location derived from your IP address, and diagnostics such as crash and performance data, in order to show and measure ads. If you decline tracking, you still see ads, but they are not personalised using the advertising identifier. You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking. Your posts and replies are never used to target ads.</p>
 
     <h3>Device and Usage Data</h3>
-    <p>Firebase may collect limited technical data such as your device type, OS version, and app usage patterns for the purpose of app stability and crash reporting. This data is not used to identify you personally.</p>
+    <p>Firebase and Google may collect limited technical data such as your device type, OS version, and app usage patterns for the purpose of app stability and crash reporting. This data is not used to identify you personally.</p>
 
     <h3>Push Notification Token</h3>
     <p>If you grant notification permission, Firebase Messaging stores a device token to deliver notifications. This token is not linked to your identity.</p>
@@ -60,10 +62,10 @@
     <h2>Information We Do NOT Collect</h2>
     <ul>
       <li>Your name, email address, or phone number</li>
-      <li>Your location</li>
+      <li>Your precise location</li>
       <li>Your contacts or address book</li>
-      <li>Photos or media from your device</li>
-      <li>Your IP address for identification purposes</li>
+      <li>Your photo library (we only receive a photo if you choose to attach it to a post)</li>
+      <li>Your IP address for identification purposes (ad and hosting providers see it as part of any web request)</li>
       <li>Biometric data</li>
     </ul>
   </div>
@@ -74,17 +76,20 @@
     <ul>
       <li>Provide the core functionality of the app (posting, communities, feeds)</li>
       <li>Deliver push notifications you have opted into</li>
+    <li>Show ads that keep the app free</li>
       <li>Detect and remove content that violates our community guidelines</li>
       <li>Maintain the stability and security of the platform</li>
     </ul>
-    <p>We do not sell, rent, or share your data with third parties for advertising or marketing purposes.</p>
+    <p>We do not sell your data. We share limited device and advertising data with Google AdMob only as described above, and we do not give advertisers your posts, alias or anonymous ID.</p>
   </div>
 
   <div class="card">
     <h2>Third-Party Services</h2>
     <p>The app uses the following third-party services, each governed by their own privacy policies:</p>
     <ul>
-      <li><strong>Firebase (Google)</strong> — Authentication, database, and messaging. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+      <li><strong>Google AdMob</strong> — Advertising. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><strong>Cloudinary</strong> — Photo hosting for post attachments. <a href="https://cloudinary.com/privacy">Cloudinary Privacy Policy</a></li>
+    <li><strong>Firebase (Google)</strong> — Authentication, database, and messaging. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
     </ul>
   </div>
 
